@@ -1,0 +1,12 @@
+# Backups gerados (podem conter dados sensiveis)
+backup/*.tar.gz
+backup/*.enc
+
+# Ambiente Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Nao versionar dados sensiveis reais (mantenha apenas exemplos)
+usuarios/usuarios.json
